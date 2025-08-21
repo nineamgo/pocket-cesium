@@ -1,0 +1,15 @@
+1. 修改packages/static/package.json 版本号
+
+2. pnpm run build:lib    --编译时记得设置mode
+
+3. npm config set registry=https://registry.npmjs.org    --修改镜像到官方镜像
+
+4. 进入packages-dist目录； npm login    --会提示浏览器登录
+
+5. npm publish   --发布  
+
+6. npm config set registry=https://registry.npmmirror.com  --还原到淘宝镜像
+
+
+删除之前的版本：
+npm unpublish cesium-packet@0.X.X

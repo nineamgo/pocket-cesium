@@ -1,0 +1,23 @@
+{
+  "name": "pocket-cesium",
+  "version": "0.0.1-alpha",
+  "description": "基于vue3的开发cesium的插件库；",
+  "main": "pocket-cesium.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cesium",
+    "pocket",
+    "vue3",
+    "compass",
+    "ruler",
+    "coord"
+  ],
+  "author": "nineamgo",
+  "license": "Apache 2.0",
+  "peerDependencies": {
+    "vue": "^3.5.13"
+  },
+  "dependencies": {}
+}
